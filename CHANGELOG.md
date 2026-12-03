@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.5.0](https://github.com/mertkayacs/reevesagents/compare/v2.4.1...v2.5.0) (2026-12-03)
+
+
+### Features
+
+* **models:** discover antigravity and codex models at runtime ([#239](https://github.com/mertkayacs/reevesagents/issues/239)) ([02b5541](https://github.com/mertkayacs/reevesagents/commit/02b5541a92a424687eacae31e5fee1b74636140d)), closes [#229](https://github.com/mertkayacs/reevesagents/issues/229)
+
+
+### Bug Fixes
+
+* **deps:** pin cross-spawn to 7.1.2 ([#257](https://github.com/mertkayacs/reevesagents/issues/257)) ([8f97482](https://github.com/mertkayacs/reevesagents/commit/8f97482c12106d68e8d8a91509f90ea0a0a42282))
+
 ## [2.4.1](https://github.com/mertkayacs/reevesagents/compare/v2.4.0...v2.4.1) (2026-11-30)
 
 
